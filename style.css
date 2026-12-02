@@ -1,0 +1,80 @@
+
+.main {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.car{
+   
+    border: 3px solid black;
+    border-radius: 10px;
+    border-color: grey;
+    overflow: hidden;
+    width: 250px;
+
+}
+
+.car img {
+    width: 250px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    display: inline-flex;
+}
+
+button:hover{
+    background-color: red;
+    transition: 3s;
+}
+
+body{
+    background-color:#141414;
+    color: #D1D5DB;
+}
+
+header{
+    background-color:#D4AF37;
+    color:#0506078e;
+}
+
+footer{
+    background-color:#D4AF37;
+    color:#0506078e;
+}
+
+.pages{
+    display: flex;
+    gap: 12px;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+    padding: 15px;
+  }
+  img { max-width: 100%; height: auto; }
+}
+
+@media (min-width: 600px) and (max-width: 1024px) {
+  .container {
+    padding: 20px;
+  }
+  img { max-width: 100%; height: auto; }
+}
+
+@media (min-width: 1024px) {
+  body {
+    font-size: 18px;
+  }
+
+  img { max-width: 100%; height: auto; }
+
+  .container {
+    max-width: 960px;
+    margin: 0 auto; 
+  }
+}
